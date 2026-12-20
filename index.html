@@ -4,9 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lohith Studio | Elegant Moments, Joyful Vibes — Chandapura, Bengaluru</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
   <style>
     :root {
       --bg: #fdfbf7;
@@ -22,11 +19,11 @@
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.65;
     }
     h1, h2, h3, .logo {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: Georgia, "Times New Roman", serif;
     }
     .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
@@ -45,11 +42,10 @@
       height: 74px;
     }
     .logo {
-      font-size: 1.75rem;
+      font-size: 1.65rem;
       font-weight: 700;
       color: var(--text);
       text-decoration: none;
-      letter-spacing: 0.5px;
     }
     .nav-links { display: flex; gap: 22px; align-items: center; }
     .nav-links a {
@@ -62,19 +58,20 @@
       display: inline-block;
       background: var(--accent);
       color: #ffffff !important;
-      padding: 11px 24px;
+      padding: 12px 24px;
       border-radius: 6px;
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
-      transition: background 0.2s;
+      border: none;
+      cursor: pointer;
     }
     .btn:hover { background: var(--accent-dark); }
     .btn-outline {
       display: inline-block;
       border: 1px solid var(--accent);
       color: var(--accent);
-      padding: 10px 22px;
+      padding: 11px 22px;
       border-radius: 6px;
       text-decoration: none;
       font-weight: 600;
@@ -85,7 +82,7 @@
     /* Hero */
     .hero {
       text-align: center;
-      padding: 88px 20px 72px;
+      padding: 80px 20px 64px;
       max-width: 780px;
       margin: 0 auto;
     }
@@ -98,45 +95,22 @@
       margin-bottom: 14px;
     }
     .hero h1 {
-      font-size: 3.1rem;
-      line-height: 1.15;
+      font-size: 2.9rem;
+      line-height: 1.18;
       margin-bottom: 18px;
-      font-weight: 700;
     }
     .hero p {
       color: var(--muted);
-      font-size: 1.1rem;
-      margin-bottom: 32px;
+      font-size: 1.08rem;
+      margin-bottom: 30px;
     }
     .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
     /* Sections */
-    .section { padding: 68px 0; }
-    .section-head { text-align: center; margin-bottom: 42px; }
-    .section-head h2 { font-size: 2.3rem; margin-bottom: 8px; }
+    .section { padding: 64px 0; }
+    .section-head { text-align: center; margin-bottom: 38px; }
+    .section-head h2 { font-size: 2.1rem; margin-bottom: 8px; }
     .section-head p { color: var(--muted); }
-
-    /* Portfolio Grid */
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 20px;
-    }
-    .photo-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-    }
-    .photo-card img {
-      width: 100%;
-      height: 270px;
-      object-fit: cover;
-      display: block;
-    }
-    .photo-caption { padding: 14px 18px; }
-    .photo-caption h4 { font-size: 1rem; margin-bottom: 2px; }
-    .photo-caption span { font-size: 0.85rem; color: var(--muted); }
 
     /* Services */
     .services-bg { background: #f5f0e6; }
@@ -147,36 +121,61 @@
     }
     .service-card {
       background: var(--surface);
-      padding: 30px 24px;
+      padding: 28px 24px;
       border-radius: 10px;
       border: 1px solid var(--border);
     }
-    .service-card h3 { font-size: 1.5rem; margin-bottom: 10px; color: var(--accent-dark); }
+    .service-card h3 { font-size: 1.4rem; margin-bottom: 10px; color: var(--accent-dark); }
     .service-card p { color: var(--muted); font-size: 0.95rem; }
 
-    /* Booking & Location Box */
+    /* Booking Form Card */
     .booking-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 46px 28px;
-      text-align: center;
-      max-width: 760px;
+      padding: 40px 28px;
+      max-width: 680px;
       margin: 0 auto;
     }
-    .booking-box h2 { font-size: 2.2rem; margin-bottom: 12px; }
-    .booking-box p { color: var(--muted); margin-bottom: 22px; }
+    .booking-box h2 { font-size: 2rem; margin-bottom: 10px; text-align: center; }
+    .booking-box > p { color: var(--muted); margin-bottom: 24px; text-align: center; }
+
+    .booking-form {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .booking-form label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .booking-form input, .booking-form select, .booking-form textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: var(--bg);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
     .studio-info {
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 18px;
-      margin: 24px auto;
-      max-width: 560px;
-      font-size: 0.95rem;
-      color: var(--text);
+      font-size: 0.92rem;
+      text-align: center;
     }
-    .studio-info p { margin-bottom: 6px; color: var(--text); }
+    .studio-info p { margin-bottom: 6px; }
     .studio-info p:last-child { margin-bottom: 0; }
 
     footer {
@@ -186,10 +185,11 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-    footer a { color: var(--accent-dark); text-decoration: none; font-weight: 500; }
+    footer a { color: var(--accent-dark); text-decoration: none; font-weight: 600; }
 
     @media (max-width: 640px) {
-      .hero h1 { font-size: 2.4rem; }
+      .hero h1 { font-size: 2.2rem; }
+      .form-row { grid-template-columns: 1fr; }
       .nav-links a:not(.btn) { display: none; }
     }
   </style>
@@ -200,73 +200,41 @@
     <div class="container nav">
       <a href="#" class="logo">Lohith Studio</a>
       <div class="nav-links">
-        <a href="#portfolio">Portfolio</a>
         <a href="#services">Services</a>
-        <a href="#book">Visit Studio</a>
-        <a href="https://wa.me." target="_blank" class="btn">Book Now</a>
+        <a href="#book">Book Date</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="#book" class="btn">Book Now</a>
       </div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="tagline">Event Photography Studio • Bengaluru</div>
+    <div class="tagline">Event Photography Studio • Chandapura, Bengaluru</div>
     <h1>Elegant Moments, Joyful Vibes</h1>
     <p>From intimate engagements to grand weddings and family milestones, we capture timeless stories filled with genuine emotion and natural beauty.</p>
     <div class="hero-btns">
-      <a href="https://wa.me." target="_blank" class="btn">Check Date on WhatsApp</a>
-      <a href="https://instagram.com" target="_blank" class="btn-outline">View Instagram Reel &amp; Work</a>
-    </div>
-  </section>
-
-  <section id="portfolio" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2>Featured Moments</h2>
-        <p>Follow <a href="https://instagram.com" target="_blank" style="color: var(--accent-dark); font-weight: 600;">@vivaha_wedding_stories.in</a> for our latest wedding &amp; event stories.</p>
-      </div>
-      <div class="gallery">
-        <div class="photo-card">
-          <img src="https://unsplash.com" alt="Wedding Celebration">
-          <div class="photo-caption">
-            <h4>Timeless Weddings</h4>
-            <span>Candid rituals &amp; joyful celebrations</span>
-          </div>
-        </div>
-        <div class="photo-card">
-          <img src="https://unsplash.com" alt="Engagement Couple">
-          <div class="photo-caption">
-            <h4>Engagements &amp; Couples</h4>
-            <span>Natural, romantic storytelling</span>
-          </div>
-        </div>
-        <div class="photo-card">
-          <img src="https://unsplash.com" alt="Family Milestones">
-          <div class="photo-caption">
-            <h4>Family Milestones</h4>
-            <span>Birthdays, anniversaries &amp; custom frames</span>
-          </div>
-        </div>
-      </div>
+      <a href="#book" class="btn">Book Your Event Date</a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="btn-outline">See Work on @vivaha_wedding_stories.in</a>
     </div>
   </section>
 
   <section id="services" class="section services-bg">
     <div class="container">
       <div class="section-head">
-        <h2>Photography Packages</h2>
+        <h2>Photography &amp; Studio Services</h2>
         <p>Tailored coverage for couples, families, and event planners across Bengaluru.</p>
       </div>
       <div class="grid-3">
         <div class="service-card">
           <h3>Wedding Stories</h3>
-          <p>Full-day candid &amp; traditional coverage, cinematic films, high-resolution gallery, and handcrafted albums.</p>
+          <p>Full-day candid &amp; traditional coverage, cinematic wedding films, curated high-resolution galleries, and handcrafted albums.</p>
         </div>
         <div class="service-card">
           <h3>Pre-Wedding &amp; Engagement</h3>
           <p>Relaxed outdoor or studio sessions designed around your chemistry, outfits, and favorite locations.</p>
         </div>
         <div class="service-card">
-          <h3>Milestones &amp; Studio</h3>
+          <h3>Milestones &amp; Framing</h3>
           <p>Birthdays, baby showers, housewarmings, portraits, and custom photo framing at our Chandapura studio.</p>
         </div>
       </div>
@@ -276,11 +244,72 @@
   <section id="book" class="section">
     <div class="container">
       <div class="booking-box">
-        <h2>Let’s Capture Your Celebration</h2>
-        <p>Message us your event date and venue on WhatsApp, or drop by our studio in Chandapura to view sample albums.</p>
+        <h2>Check Availability &amp; Book</h2>
+        <p>Fill in your event details below—it will open a ready-to-send booking inquiry straight to our WhatsApp.</p>
+
+        <form class="booking-form" onsubmit="sendWhatsAppBooking(event)">
+          <div class="form-row">
+            <div>
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" placeholder="e.g. Rahul &amp; Priya" required />
+            </div>
+            <div>
+              <label for="eventType">Event Type</label>
+              <select id="eventType">
+                <option value="Wedding Photography">Wedding Photography</option>
+                <option value="Pre-Wedding / Engagement">Pre-Wedding / Engagement</option>
+                <option value="Birthday / Family Milestone">Birthday / Family Milestone</option>
+                <option value="Studio Portrait / Custom Frame">Studio Portrait / Custom Frame</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="eventDate">Event Date</label>
+              <input type="date" id="eventDate" required />
+            </div>
+            <div>
+              <label for="venue">Venue / Area</label>
+              <input type="text" id="venue" placeholder="e.g. Chandapura / Electronic City" required />
+            </div>
+          </div>
+
+          <div>
+            <label for="notes">Anything else you'd like to share? (Optional)</label>
+            <textarea id="notes" rows="3" placeholder="Number of days, candid + traditional, album requirements..."></textarea>
+          </div>
+
+          <button type="submit" class="btn" style="width: 100%; font-size: 1rem;">Send Booking Request on WhatsApp</button>
+        </form>
+
         <div class="studio-info">
-          <p><strong>Studio Address:</strong> Shop No 2, Terracon Doctors Enclave, Chandapura, Bengaluru, Karnataka 560081</p>
-          <p><strong>Phone / WhatsApp:</strong> +91 90356 22268</p>
-          <p><strong>Instagram:</strong> <a href="https://instagram.com" target="_blank" style="color: var(--accent-dark);">@vivaha_wedding_stories.in</a></p>
+          <p><strong>Visit Our Studio:</strong> Shop No 2, Terracon Doctors Enclave, Chandapura, Bengaluru, Karnataka 560081</p>
+          <p><strong>Call / WhatsApp:</strong> <a href="tel:+919035622268" style="color: var(--accent-dark);">+91 90356 22268</a></p>
+          <p><strong>Instagram:</strong> <a href="https://instagram.com" target="_blank" rel="noopener" style="color: var(--accent-dark);">@vivaha_wedding_stories.in</a></p>
         </div>
-        <div class="hero-btns">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Lohith Studio • Chandapura, Bengaluru • <a href="https://instagram.com" target="_blank" rel="noopener">@vivaha_wedding_stories.in</a></p>
+  </footer>
+
+  <script>
+    function sendWhatsAppBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+const eventType = document.getElementById('eventType').value;
+const date = document.getElementById('eventDate').value;
+const venue = document.getElementById('venue').value.trim();
+const notes = document.getElementById('notes').value.trim();
+let msg = Hi Lohith Studio! I'd like to book a photography session.\n\n;
+msg += *Name:* ${name}\n;
+msg += *Event:* ${eventType}\n;
+msg += *Date:* ${date}\n;
+msg += *Venue:* ${venue}\n;
+if (notes) msg += *Details:* ${notes}\n;
+const url = https://whatsapp.com{encodeURIComponent(msg)};
+window.open(url, '_blank');
+}
