@@ -27,7 +27,6 @@
     }
     .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
-    /* Navbar */
     header {
       background: rgba(253, 251, 247, 0.96);
       border-bottom: 1px solid var(--border);
@@ -47,7 +46,7 @@
       color: var(--text);
       text-decoration: none;
     }
-    .nav-links { display: flex; gap: 22px; align-items: center; }
+    .nav-links { display: flex; gap: 20px; align-items: center; }
     .nav-links a {
       text-decoration: none;
       color: var(--muted);
@@ -77,13 +76,13 @@
       font-weight: 600;
       font-size: 0.95rem;
       background: var(--surface);
+      cursor: pointer;
     }
 
-    /* Hero */
     .hero {
       text-align: center;
-      padding: 80px 20px 64px;
-      max-width: 780px;
+      padding: 76px 20px 60px;
+      max-width: 800px;
       margin: 0 auto;
     }
     .tagline {
@@ -92,27 +91,35 @@
       font-size: 0.8rem;
       font-weight: 600;
       color: var(--accent);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
+    }
+    .rating-pill {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
     }
     .hero h1 {
       font-size: 2.9rem;
       line-height: 1.18;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     .hero p {
       color: var(--muted);
       font-size: 1.08rem;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
-    .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
-    /* Sections */
     .section { padding: 64px 0; }
     .section-head { text-align: center; margin-bottom: 38px; }
     .section-head h2 { font-size: 2.1rem; margin-bottom: 8px; }
     .section-head p { color: var(--muted); }
 
-    /* Services */
     .services-bg { background: #f5f0e6; }
     .grid-3 {
       display: grid;
@@ -128,13 +135,12 @@
     .service-card h3 { font-size: 1.4rem; margin-bottom: 10px; color: var(--accent-dark); }
     .service-card p { color: var(--muted); font-size: 0.95rem; }
 
-    /* Booking Form Card */
     .booking-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 40px 28px;
-      max-width: 680px;
+      max-width: 700px;
       margin: 0 auto;
     }
     .booking-box h2 { font-size: 2rem; margin-bottom: 10px; text-align: center; }
@@ -143,7 +149,7 @@
     .booking-form {
       display: grid;
       gap: 14px;
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
     .booking-form label {
       font-size: 0.88rem;
@@ -171,12 +177,18 @@
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 18px;
-      font-size: 0.92rem;
+      padding: 20px;
+      font-size: 0.94rem;
       text-align: center;
     }
-    .studio-info p { margin-bottom: 6px; }
-    .studio-info p:last-child { margin-bottom: 0; }
+    .studio-info p { margin-bottom: 8px; }
+    .profile-links {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
 
     footer {
       text-align: center;
@@ -201,20 +213,22 @@
       <a href="#" class="logo">Lohith Studio</a>
       <div class="nav-links">
         <a href="#services">Services</a>
-        <a href="#book">Book Date</a>
-        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" class="insta-link" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" class="google-link" target="_blank" rel="noopener">Google Profile</a>
         <a href="#book" class="btn">Book Now</a>
       </div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="tagline">Event Photography Studio • Chandapura, Bengaluru</div>
+    <div class="tagline">Event Photography Studio • Chandapura &amp; Bommasandra, Bengaluru</div>
+    <div class="rating-pill">★ 5.0 Rated Studio • 75+ Happy Client Reviews</div>
     <h1>Elegant Moments, Joyful Vibes</h1>
-    <p>From intimate engagements to grand weddings and family milestones, we capture timeless stories filled with genuine emotion and natural beauty.</p>
+    <p>From intimate engagements and model portraits to grand weddings and family milestones, we capture timeless stories filled with genuine emotion.</p>
     <div class="hero-btns">
       <a href="#book" class="btn">Book Your Event Date</a>
-      <a href="https://instagram.com" target="_blank" rel="noopener" class="btn-outline">See Work on @vivaha_wedding_stories.in</a>
+      <a href="#" class="btn-outline insta-link" target="_blank" rel="noopener">Instagram (@vivaha_wedding_stories.in)</a>
+      <a href="#" class="btn-outline google-link" target="_blank" rel="noopener">Google Studio &amp; Reviews</a>
     </div>
   </section>
 
@@ -222,7 +236,7 @@
     <div class="container">
       <div class="section-head">
         <h2>Photography &amp; Studio Services</h2>
-        <p>Tailored coverage for couples, families, and event planners across Bengaluru.</p>
+        <p>Tailored coverage for couples, families, and portfolios across Bengaluru.</p>
       </div>
       <div class="grid-3">
         <div class="service-card">
@@ -230,12 +244,12 @@
           <p>Full-day candid &amp; traditional coverage, cinematic wedding films, curated high-resolution galleries, and handcrafted albums.</p>
         </div>
         <div class="service-card">
-          <h3>Pre-Wedding &amp; Engagement</h3>
-          <p>Relaxed outdoor or studio sessions designed around your chemistry, outfits, and favorite locations.</p>
+          <h3>Pre-Wedding &amp; Model Portfolios</h3>
+          <p>Relaxed outdoor or studio portrait sessions designed around your style, outfits, and favorite locations.</p>
         </div>
         <div class="service-card">
-          <h3>Milestones &amp; Framing</h3>
-          <p>Birthdays, baby showers, housewarmings, portraits, and custom photo framing at our Chandapura studio.</p>
+          <h3>Milestones &amp; Custom Frames</h3>
+          <p>Birthdays, baby showers, housewarmings, and custom photo framing at our Chandapura / Bommasandra studio (Open till 9:00 PM).</p>
         </div>
       </div>
     </div>
@@ -245,7 +259,7 @@
     <div class="container">
       <div class="booking-box">
         <h2>Check Availability &amp; Book</h2>
-        <p>Fill in your event details below—it will open a ready-to-send booking inquiry straight to our WhatsApp.</p>
+        <p>Fill in your event details below—it opens a pre-filled booking inquiry straight to our WhatsApp.</p>
 
         <form class="booking-form" onsubmit="sendWhatsAppBooking(event)">
           <div class="form-row">
@@ -254,12 +268,13 @@
               <input type="text" id="clientName" placeholder="e.g. Rahul &amp; Priya" required />
             </div>
             <div>
-              <label for="eventType">Event Type</label>
+              <label for="eventType">Service / Event Type</label>
               <select id="eventType">
                 <option value="Wedding Photography">Wedding Photography</option>
                 <option value="Pre-Wedding / Engagement">Pre-Wedding / Engagement</option>
+                <option value="Model / Portrait Photography">Model / Portrait Photography</option>
                 <option value="Birthday / Family Milestone">Birthday / Family Milestone</option>
-                <option value="Studio Portrait / Custom Frame">Studio Portrait / Custom Frame</option>
+                <option value="Custom Photo Frame / Studio Visit">Custom Photo Frame / Studio Visit</option>
               </select>
             </div>
           </div>
@@ -271,45 +286,51 @@
             </div>
             <div>
               <label for="venue">Venue / Area</label>
-              <input type="text" id="venue" placeholder="e.g. Chandapura / Electronic City" required />
+              <input type="text" id="venue" placeholder="e.g. Chandapura / Bommasandra" required />
             </div>
           </div>
 
           <div>
             <label for="notes">Anything else you'd like to share? (Optional)</label>
-            <textarea id="notes" rows="3" placeholder="Number of days, candid + traditional, album requirements..."></textarea>
+            <textarea id="notes" rows="3" placeholder="Number of days, candid + traditional, album or frame requirements..."></textarea>
           </div>
 
           <button type="submit" class="btn" style="width: 100%; font-size: 1rem;">Send Booking Request on WhatsApp</button>
         </form>
 
         <div class="studio-info">
-          <p><strong>Visit Our Studio:</strong> Shop No 2, Terracon Doctors Enclave, Chandapura, Bengaluru, Karnataka 560081</p>
-          <p><strong>Call / WhatsApp:</strong> <a href="tel:+919035622268" style="color: var(--accent-dark);">+91 90356 22268</a></p>
-          <p><strong>Instagram:</strong> <a href="https://instagram.com" target="_blank" rel="noopener" style="color: var(--accent-dark);">@vivaha_wedding_stories.in</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
+          <p><strong>Visit Our Studio:</strong> 
+            Shop No 2, Terracon Doctors Enclave, Chandapura TCP Layout, 8th Cross Rd, Bommasandra, Bengaluru 560081 / 560099</p>
+Hours: Open Daily until 9:00 PM • Phone / WhatsApp: +91 90356 22268
+Open Instagram
+Open Google Profile & Map
 
-  <footer>
-    <p>© 2026 Lohith Studio • Chandapura, Bengaluru • <a href="https://instagram.com" target="_blank" rel="noopener">@vivaha_wedding_stories.in</a></p>
-  </footer>
 
-  <script>
-    function sendWhatsAppBooking(e) {
-      e.preventDefault();
-      const name = document.getElementById('clientName').value.trim();
-const eventType = document.getElementById('eventType').value;
-const date = document.getElementById('eventDate').value;
-const venue = document.getElementById('venue').value.trim();
-const notes = document.getElementById('notes').value.trim();
-let msg = Hi Lohith Studio! I'd like to book a photography session.\n\n;
-msg += *Name:* ${name}\n;
-msg += *Event:* ${eventType}\n;
-msg += *Date:* ${date}\n;
-msg += *Venue:* ${venue}\n;
-if (notes) msg += *Details:* ${notes}\n;
-const url = https://wa.me{encodeURIComponent(msg)};
-window.open(url, '_blank');
+
+© 2026 Lohith Studio • Chandapura & Bommasandra, Bengaluru • @vivaha_wedding_stories.in • Google Maps
+var INSTA_URL = "https://www.instagram.com/vivaha_wedding_stories.in?cnvx=MXJ0dGMwZ2oyamZzeg==";
+var GOOGLE_URL = "google.com";
+document.querySelectorAll(".insta-link").forEach(function(el) {
+el.href = INSTA_URL;
+});
+document.querySelectorAll(".google-link").forEach(function(el) {
+el.href = GOOGLE_URL;
+});
+function sendWhatsAppBooking(e) {
+e.preventDefault();
+var name = document.getElementById("clientName").value.trim();
+var eventType = document.getElementById("eventType").value;
+var date = document.getElementById("eventDate").value;
+var venue = document.getElementById("venue").value.trim();
+var notes = document.getElementById("notes").value.trim();
+var msg = "Hi Lohith Studio! I'd like to book a photography session.\n\n"
++ "Name: " + name + "\n"
++ "Service: " + eventType + "\n"
++ "Date: " + date + "\n"
++ "Venue: " + venue + "\n";
+if (notes) {
+msg += "Details: " + notes + "\n";
+}
+var waUrl = "whatsapp.com" + encodeURIComponent(msg);
+window.open(waUrl, "_blank");
 }
