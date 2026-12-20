@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lohith Studio | Elegant Moments, Joyful Vibes</title>
+  <title>Lohith Studio | Elegant Moments, Joyful Vibes — Chandapura, Bengaluru</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
   <style>
     :root {
@@ -16,6 +18,7 @@
       --border: #e7e5e4;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       background: var(--bg);
       color: var(--text);
@@ -29,7 +32,7 @@
 
     /* Navbar */
     header {
-      background: rgba(253, 251, 247, 0.95);
+      background: rgba(253, 251, 247, 0.96);
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
@@ -48,7 +51,7 @@
       text-decoration: none;
       letter-spacing: 0.5px;
     }
-    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links { display: flex; gap: 22px; align-items: center; }
     .nav-links a {
       text-decoration: none;
       color: var(--muted);
@@ -76,12 +79,13 @@
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
+      background: var(--surface);
     }
 
     /* Hero */
     .hero {
       text-align: center;
-      padding: 90px 20px 75px;
+      padding: 88px 20px 72px;
       max-width: 780px;
       margin: 0 auto;
     }
@@ -107,8 +111,8 @@
     .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
     /* Sections */
-    .section { padding: 70px 0; }
-    .section-head { text-align: center; margin-bottom: 44px; }
+    .section { padding: 68px 0; }
+    .section-head { text-align: center; margin-bottom: 42px; }
     .section-head h2 { font-size: 2.3rem; margin-bottom: 8px; }
     .section-head p { color: var(--muted); }
 
@@ -126,7 +130,7 @@
     }
     .photo-card img {
       width: 100%;
-      height: 260px;
+      height: 270px;
       object-fit: cover;
       display: block;
     }
@@ -150,18 +154,30 @@
     .service-card h3 { font-size: 1.5rem; margin-bottom: 10px; color: var(--accent-dark); }
     .service-card p { color: var(--muted); font-size: 0.95rem; }
 
-    /* Booking Box */
+    /* Booking & Location Box */
     .booking-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 48px 28px;
+      padding: 46px 28px;
       text-align: center;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
     }
     .booking-box h2 { font-size: 2.2rem; margin-bottom: 12px; }
-    .booking-box p { color: var(--muted); margin-bottom: 26px; }
+    .booking-box p { color: var(--muted); margin-bottom: 22px; }
+    .studio-info {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      margin: 24px auto;
+      max-width: 560px;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .studio-info p { margin-bottom: 6px; color: var(--text); }
+    .studio-info p:last-child { margin-bottom: 0; }
 
     footer {
       text-align: center;
@@ -169,6 +185,12 @@
       border-top: 1px solid var(--border);
       color: var(--muted);
       font-size: 0.9rem;
+    }
+    footer a { color: var(--accent-dark); text-decoration: none; font-weight: 500; }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 2.4rem; }
+      .nav-links a:not(.btn) { display: none; }
     }
   </style>
 </head>
@@ -180,18 +202,19 @@
       <div class="nav-links">
         <a href="#portfolio">Portfolio</a>
         <a href="#services">Services</a>
-        <a href="#book" class="btn">Book a Session</a>
+        <a href="#book">Visit Studio</a>
+        <a href="https://wa.me." target="_blank" class="btn">Book Now</a>
       </div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="tagline">Event Photography Studio</div>
+    <div class="tagline">Event Photography Studio • Bengaluru</div>
     <h1>Elegant Moments, Joyful Vibes</h1>
     <p>From intimate engagements to grand weddings and family milestones, we capture timeless stories filled with genuine emotion and natural beauty.</p>
     <div class="hero-btns">
       <a href="https://wa.me." target="_blank" class="btn">Check Date on WhatsApp</a>
-      <a href="#portfolio" class="btn-outline">Explore Portfolio</a>
+      <a href="https://instagram.com" target="_blank" class="btn-outline">View Instagram Reel &amp; Work</a>
     </div>
   </section>
 
@@ -199,11 +222,11 @@
     <div class="container">
       <div class="section-head">
         <h2>Featured Moments</h2>
-        <p>A glimpse into recent celebrations we’ve had the honor to capture.</p>
+        <p>Follow <a href="https://instagram.com" target="_blank" style="color: var(--accent-dark); font-weight: 600;">@vivaha_wedding_stories.in</a> for our latest wedding &amp; event stories.</p>
       </div>
       <div class="gallery">
         <div class="photo-card">
-          <img src="https://unsplash.com" alt="Wedding Moment">
+          <img src="https://unsplash.com" alt="Wedding Celebration">
           <div class="photo-caption">
             <h4>Timeless Weddings</h4>
             <span>Candid rituals &amp; joyful celebrations</span>
@@ -217,10 +240,10 @@
           </div>
         </div>
         <div class="photo-card">
-          <img src="https://unsplash.com" alt="Family Milestone">
+          <img src="https://unsplash.com" alt="Family Milestones">
           <div class="photo-caption">
             <h4>Family Milestones</h4>
-            <span>Birthdays, anniversaries &amp; gatherings</span>
+            <span>Birthdays, anniversaries &amp; custom frames</span>
           </div>
         </div>
       </div>
@@ -231,20 +254,20 @@
     <div class="container">
       <div class="section-head">
         <h2>Photography Packages</h2>
-        <p>Tailored coverage for couples, families, and event planners.</p>
+        <p>Tailored coverage for couples, families, and event planners across Bengaluru.</p>
       </div>
       <div class="grid-3">
         <div class="service-card">
           <h3>Wedding Stories</h3>
-          <p>Full-day candid &amp; traditional coverage, curated high-resolution gallery, and custom handcrafted albums.</p>
+          <p>Full-day candid &amp; traditional coverage, cinematic films, high-resolution gallery, and handcrafted albums.</p>
         </div>
         <div class="service-card">
           <h3>Pre-Wedding &amp; Engagement</h3>
           <p>Relaxed outdoor or studio sessions designed around your chemistry, outfits, and favorite locations.</p>
         </div>
         <div class="service-card">
-          <h3>Milestones &amp; Events</h3>
-          <p>Warm, unobtrusive event coverage for birthdays, baby showers, housewarmings, and private celebrations.</p>
+          <h3>Milestones &amp; Studio</h3>
+          <p>Birthdays, baby showers, housewarmings, portraits, and custom photo framing at our Chandapura studio.</p>
         </div>
       </div>
     </div>
@@ -254,16 +277,10 @@
     <div class="container">
       <div class="booking-box">
         <h2>Let’s Capture Your Celebration</h2>
-        <p>Tell us your event date, venue, and vision—we’ll get back to you quickly with availability and package details.</p>
-        <a href="https://wa.me." target="_blank" class="btn">Message on WhatsApp</a>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2026 Lohith Studio • Elegant Moments, Joyful Vibes</p>
-  </footer>
-
-</body>
-</html>
-
+        <p>Message us your event date and venue on WhatsApp, or drop by our studio in Chandapura to view sample albums.</p>
+        <div class="studio-info">
+          <p><strong>Studio Address:</strong> Shop No 2, Terracon Doctors Enclave, Chandapura, Bengaluru, Karnataka 560081</p>
+          <p><strong>Phone / WhatsApp:</strong> +91 90356 22268</p>
+          <p><strong>Instagram:</strong> <a href="https://instagram.com" target="_blank" style="color: var(--accent-dark);">@vivaha_wedding_stories.in</a></p>
+        </div>
+        <div class="hero-btns">
