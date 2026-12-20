@@ -1,1 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lohith Studio | Elegant Moments, Joyful Vibes</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fdfbf7;
+      --surface: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --accent: #b45309;
+      --accent-dark: #92400e;
+      --border: #e7e5e4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.65;
+    }
+    h1, h2, h3, .logo {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navbar */
+    header {
+      background: rgba(253, 251, 247, 0.95);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 74px;
+    }
+    .logo {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: 0.5px;
+    }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 11px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .btn-outline {
+      display: inline-block;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 10px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 90px 20px 75px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .tagline {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: 3.1rem;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-bottom: 32px;
+    }
+    .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    /* Sections */
+    .section { padding: 70px 0; }
+    .section-head { text-align: center; margin-bottom: 44px; }
+    .section-head h2 { font-size: 2.3rem; margin-bottom: 8px; }
+    .section-head p { color: var(--muted); }
+
+    /* Portfolio Grid */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .photo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .photo-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+    .photo-caption { padding: 14px 18px; }
+    .photo-caption h4 { font-size: 1rem; margin-bottom: 2px; }
+    .photo-caption span { font-size: 0.85rem; color: var(--muted); }
+
+    /* Services */
+    .services-bg { background: #f5f0e6; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--surface);
+      padding: 30px 24px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .service-card h3 { font-size: 1.5rem; margin-bottom: 10px; color: var(--accent-dark); }
+    .service-card p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Booking Box */
+    .booking-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 48px 28px;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .booking-box h2 { font-size: 2.2rem; margin-bottom: 12px; }
+    .booking-box p { color: var(--muted); margin-bottom: 26px; }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">Lohith Studio</a>
+      <div class="nav-links">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#book" class="btn">Book a Session</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="tagline">Event Photography Studio</div>
+    <h1>Elegant Moments, Joyful Vibes</h1>
+    <p>From intimate engagements to grand weddings and family milestones, we capture timeless stories filled with genuine emotion and natural beauty.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me." target="_blank" class="btn">Check Date on WhatsApp</a>
+      <a href="#portfolio" class="btn-outline">Explore Portfolio</a>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured Moments</h2>
+        <p>A glimpse into recent celebrations we’ve had the honor to capture.</p>
+      </div>
+      <div class="gallery">
+        <div class="photo-card">
+          <img src="https://unsplash.com" alt="Wedding Moment">
+          <div class="photo-caption">
+            <h4>Timeless Weddings</h4>
+            <span>Candid rituals &amp; joyful celebrations</span>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="https://unsplash.com" alt="Engagement Couple">
+          <div class="photo-caption">
+            <h4>Engagements &amp; Couples</h4>
+            <span>Natural, romantic storytelling</span>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="https://unsplash.com" alt="Family Milestone">
+          <div class="photo-caption">
+            <h4>Family Milestones</h4>
+            <span>Birthdays, anniversaries &amp; gatherings</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section services-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>Photography Packages</h2>
+        <p>Tailored coverage for couples, families, and event planners.</p>
+      </div>
+      <div class="grid-3">
+        <div class="service-card">
+          <h3>Wedding Stories</h3>
+          <p>Full-day candid &amp; traditional coverage, curated high-resolution gallery, and custom handcrafted albums.</p>
+        </div>
+        <div class="service-card">
+          <h3>Pre-Wedding &amp; Engagement</h3>
+          <p>Relaxed outdoor or studio sessions designed around your chemistry, outfits, and favorite locations.</p>
+        </div>
+        <div class="service-card">
+          <h3>Milestones &amp; Events</h3>
+          <p>Warm, unobtrusive event coverage for birthdays, baby showers, housewarmings, and private celebrations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="section">
+    <div class="container">
+      <div class="booking-box">
+        <h2>Let’s Capture Your Celebration</h2>
+        <p>Tell us your event date, venue, and vision—we’ll get back to you quickly with availability and package details.</p>
+        <a href="https://wa.me." target="_blank" class="btn">Message on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Lohith Studio • Elegant Moments, Joyful Vibes</p>
+  </footer>
+
+</body>
+</html>
 
