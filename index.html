@@ -300,4 +300,55 @@
 
         <div class="studio-info">
           <p><strong>Visit Our Studio:</strong> 
-           
+                   <div class="studio-info">
+          <p><strong>Visit Our Studio:</strong> Shop No 2, Terracon Doctors Enclave, Chandapura TCP Layout, 8th Cross Rd, Bommasandra, Bengaluru 560081 / 560099</p>
+          <p><strong>Hours:</strong> Open Daily until 9:00 PM • <strong>Phone / WhatsApp:</strong> <a href="tel:+919035622268" style="color: var(--accent-dark);">+91 90356 22268</a></p>
+          <div class="profile-links">
+            <a href="#book" class="btn-outline insta-link" target="_blank" rel="noopener">Open Instagram</a>
+            <a href="#book" class="btn-outline google-link" target="_blank" rel="noopener">Open Google Profile &amp; Map</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Lohith Studio • Chandapura &amp; Bommasandra, Bengaluru • <a href="#book" class="insta-link" target="_blank" rel="noopener">@vivaha_wedding_stories.in</a> • <a href="#book" class="google-link" target="_blank" rel="noopener">Google Maps</a></p>
+  </footer>
+
+  <script>
+    var INSTA_URL = "https://www.instagram" + ".com/vivaha_wedding_stories.in?cnvx=MXJ0dGMwZ2oyamZzeg==";
+    var GOOGLE_URL = "https://www.google" + ".com/maps/search/?api=1&query=Lohith+Studio+Chandapura+Bommasandra+Bengaluru";
+
+    document.querySelectorAll(".insta-link").forEach(function(el) {
+      el.href = INSTA_URL;
+    });
+    document.querySelectorAll(".google-link").forEach(function(el) {
+      el.href = GOOGLE_URL;
+    });
+
+    function sendWhatsAppBooking(e) {
+      e.preventDefault();
+      var name = document.getElementById("clientName").value.trim();
+      var eventType = document.getElementById("eventType").value;
+      var date = document.getElementById("eventDate").value;
+      var venue = document.getElementById("venue").value.trim();
+      var notes = document.getElementById("notes").value.trim();
+
+      var msg = "Hi Lohith Studio! I'd like to book a photography session.\n\n"
+        + "Name: " + name + "\n"
+        + "Service: " + eventType + "\n"
+        + "Date: " + date + "\n"
+        + "Venue: " + venue + "\n";
+      if (notes) {
+        msg += "Details: " + notes + "\n";
+      }
+
+      var waBase = "https://api.whatsapp" + ".com/send?phone=919035622268&text=";
+      window.open(waBase + encodeURIComponent(msg), "_blank");
+    }
+  </script>
+
+</body>
+</html>
+
